@@ -22,7 +22,7 @@ Tested with R 4.5.3 on Windows.
 
 Because `data/covariates.tif` (`135.6 MB`) exceeds GitHub's 100 MB file limit, it is ignored by Git and hosted on Zenodo:
 
-1. Download `covariates.tif` from Zenodo: `<ZENODO_RECORD_URL>` *(replace with your Zenodo DOI/URL after upload)*.
+1. Download `covariates.tif` from Zenodo: https://doi.org/10.5281/zenodo.25646734
 2. Place it at `data/covariates.tif`.
 3. Optional integrity check (SHA-256):
    `D436ECEF220EA9DFCAD97BA5E210C7F9B3BE5BCC9004BE1CF0021C63EBF9D36B`
