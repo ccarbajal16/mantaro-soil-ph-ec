@@ -1,14 +1,31 @@
 # Soil pH and electrical conductivity in the Alto Mantaro, Peru: reproducible ensemble workflow
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25646734.svg)](https://doi.org/10.5281/zenodo.25646734)
+[![Article DOI](https://img.shields.io/badge/Frontiers%20in%20Soil%20Science-10.3389%2Ffsoil.2025.1673628-blue)](https://doi.org/10.3389/fsoil.2025.1673628)
+[![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
+
 Reproducible R pipeline and data for digital soil mapping of **soil pH** and **electrical conductivity (EC)** using ensemble machine learning (SVM, ANN, Random Forest, and XGBoost), guided by:
 
 > Carbajal-Llosa C, Barja A and Pizarro S (2025). Ensemble machine learning for digital mapping of soil pH and electrical conductivity in the Andean agroecosystem of Peru. *Frontiers in Soil Science* 5:1673628. https://doi.org/10.3389/fsoil.2025.1673628
+
+## Spatial predictions
+
+Predicted maps across the Alto Mantaro sub-basin (30.4 m resolution) for the four base learners (`SVM`, `ANN`, `RF`, `XGBoost`), simple average (`Average`), and out-of-fold inverse-MSE weighted ensemble (`Weighted`):
+
+**Soil pH** (Weighted Ensemble 5-fold Spatial Block CV: RMSE `0.993`, MAE `0.828`, R² `0.226`)
+
+![Predicted soil pH maps across the Alto Mantaro sub-basin](figures/fig9_pH_maps.png)
+
+**Soil electrical conductivity (EC, mS/m)** (Weighted Ensemble 5-fold Spatial Block CV: RMSE `7.828`, MAE `4.571`, R² `0.007`, R² log `0.070`)
+
+![Predicted soil EC maps across the Alto Mantaro sub-basin](figures/fig10_EC_maps.png)
 
 ## Contents
 
 ```
 data/     soil samples (n = 204), study area boundary, and covariates.tif (via Zenodo)
 doc/      reference article (fsoil-5-1673628.pdf)
+figures/  preview prediction maps shown in this README
 R/        numbered analysis scripts (00_config.R through 05_maps.R)
 run_all.R runs the full pipeline end-to-end and logs session_info.txt
 renv.lock locked package versions (CRAN snapshot of 2025-05-20)
