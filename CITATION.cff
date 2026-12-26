@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article below."
+title: "Data and code for: Ensemble machine learning for digital mapping of soil pH and electrical conductivity in the Andean agroecosystem of Peru"
+type: dataset
+authors:
+  - family-names: Carbajal-Llosa
+    given-names: Carlos
+  - family-names: Barja
+    given-names: Antony
+  - family-names: Pizarro
+    given-names: Samuel
+preferred-citation:
+  type: article
+  title: "Ensemble machine learning for digital mapping of soil pH and electrical conductivity in the Andean agroecosystem of Peru"
+  authors:
+    - family-names: Carbajal-Llosa
+      given-names: Carlos
+    - family-names: Barja
+      given-names: Antony
+    - family-names: Pizarro
+      given-names: Samuel
+  journal: "Frontiers in Soil Science"
+  volume: 5
+  start: 1673628
+  year: 2025
+  doi: 10.3389/fsoil.2025.1673628

@@ -1,0 +1,10 @@
+outputs/
+models/
+data/covariates.tif
+renv/
+.Rprofile
+.Rhistory
+.RData
+.Rproj.user/
+*.aux.xml
+Rplots.pdf
